@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Romain Grandchamp": {},
+    "Claire Braboszcz": {},
+    "Arnaud Delorme": {}
+  },
+  "funding_references": [
+    {
+      "funder_name": "This work was supported by a thesis fellowship from the French ministry of research, a grant from the FRM Foundation and a grant from ANR."
+    },
+    {
+      "funder_name": "French Ministry of Research",
+      "award_title": "Thesis fellowship"
+    },
+    {
+      "funder_name": "FRM Foundation"
+    },
+    {
+      "funder_name": "ANR"
+    }
+  ],
+  "title": "Mind wandering during breath counting: repeated EEG recordings and structural MRI",
+  "license": "CC0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg",
+    "anat"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001599",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001599",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2014.00031",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "9.19 GB (25 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".gz",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains repeated EEG recordings and structural MRI from two adults performing a breath-counting task designed to elicit mind wandering. Each participant completed eleven sessions of 64-channel BioSemi EEG, with self-caught reports of mind wandering and a background auditory oddball sequence. The release also includes one defaced T1-weighted MRI per participant, which supports within-subject studies of EEG stability across sessions.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz (64 scalp channels, 15 auxiliary channels, one digital status channel). Participants silently counted breaths backward from ten to one and pressed a button when they noticed their mind had wandered, followed by a questionnaire. An auditory oddball sequence played in the background. T1-weighted MRIs were defaced with PyDeface 2.1.0.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mind wandering"
+    },
+    {
+      "term": "breath counting"
+    },
+    {
+      "term": "meditation"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "repeated sessions"
+    },
+    {
+      "term": "structural MRI"
+    }
+  ],
+  "source_hash": "3da5b6b32608bc939158273d759f541061ca2dd6753cee23939b55263e39dd16"
+}
