@@ -1,0 +1,81 @@
+name	type	units	description	low_cutoff	high_cutoff
+Fp1	EEG	µV	Active Electrode	0	208
+AF7	EEG	µV	Active Electrode	0	208
+AF3	EEG	µV	Active Electrode	0	208
+F1	EEG	µV	Active Electrode	0	208
+F3	EEG	µV	Active Electrode	0	208
+F5	EEG	µV	Active Electrode	0	208
+F7	EEG	µV	Active Electrode	0	208
+FT7	EEG	µV	Active Electrode	0	208
+FC5	EEG	µV	Active Electrode	0	208
+FC3	EEG	µV	Active Electrode	0	208
+FC1	EEG	µV	Active Electrode	0	208
+C1	EEG	µV	Active Electrode	0	208
+C3	EEG	µV	Active Electrode	0	208
+C5	EEG	µV	Active Electrode	0	208
+T7	EEG	µV	Active Electrode	0	208
+TP7	EEG	µV	Active Electrode	0	208
+CP5	EEG	µV	Active Electrode	0	208
+CP3	EEG	µV	Active Electrode	0	208
+CP1	EEG	µV	Active Electrode	0	208
+P1	EEG	µV	Active Electrode	0	208
+P3	EEG	µV	Active Electrode	0	208
+P5	EEG	µV	Active Electrode	0	208
+P7	EEG	µV	Active Electrode	0	208
+P9	EEG	µV	Active Electrode	0	208
+PO7	EEG	µV	Active Electrode	0	208
+PO3	EEG	µV	Active Electrode	0	208
+O1	EEG	µV	Active Electrode	0	208
+Iz	EEG	µV	Active Electrode	0	208
+Oz	EEG	µV	Active Electrode	0	208
+POz	EEG	µV	Active Electrode	0	208
+Pz	EEG	µV	Active Electrode	0	208
+CPz	EEG	µV	Active Electrode	0	208
+Fpz	EEG	µV	Active Electrode	0	208
+Fp2	EEG	µV	Active Electrode	0	208
+AF8	EEG	µV	Active Electrode	0	208
+AF4	EEG	µV	Active Electrode	0	208
+AFz	EEG	µV	Active Electrode	0	208
+Fz	EEG	µV	Active Electrode	0	208
+F2	EEG	µV	Active Electrode	0	208
+F4	EEG	µV	Active Electrode	0	208
+F6	EEG	µV	Active Electrode	0	208
+F8	EEG	µV	Active Electrode	0	208
+FT8	EEG	µV	Active Electrode	0	208
+FC6	EEG	µV	Active Electrode	0	208
+FC4	EEG	µV	Active Electrode	0	208
+FC2	EEG	µV	Active Electrode	0	208
+FCz	EEG	µV	Active Electrode	0	208
+Cz	EEG	µV	Active Electrode	0	208
+C2	EEG	µV	Active Electrode	0	208
+C4	EEG	µV	Active Electrode	0	208
+C6	EEG	µV	Active Electrode	0	208
+T8	EEG	µV	Active Electrode	0	208
+TP8	EEG	µV	Active Electrode	0	208
+CP6	EEG	µV	Active Electrode	0	208
+CP4	EEG	µV	Active Electrode	0	208
+CP2	EEG	µV	Active Electrode	0	208
+P2	EEG	µV	Active Electrode	0	208
+P4	EEG	µV	Active Electrode	0	208
+P6	EEG	µV	Active Electrode	0	208
+P8	EEG	µV	Active Electrode	0	208
+P10	EEG	µV	Active Electrode	0	208
+PO8	EEG	µV	Active Electrode	0	208
+PO4	EEG	µV	Active Electrode	0	208
+O2	EEG	µV	Active Electrode	0	208
+EXG1	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG2	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG3	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG4	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG5	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG6	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG7	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+EXG8	MISC	µV	External active electrode; placement and use are undocumented.	0	208
+GSR1	GSR	nS	Pair GSR Electrodes	0	208
+GSR2	GSR	nS	Pair GSR Electrodes	0	208
+Erg1	MISC	µV	Straingage	0	208
+Erg2	MISC	µV	Straingage	0	208
+Resp	RESP	µV	Respiration belt	0	208
+Plet	PPG	µV	IR Finger Sensor	0	208
+Temp	TEMP	°C	Temperature Sensor	0	208
+Status	TRIG	n/a	Triggers and Status	n/a	n/a

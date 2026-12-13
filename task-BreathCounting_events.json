@@ -1,0 +1,35 @@
+{
+  "onset": {
+    "Description": "Time of the first sample carrying this nonzero trigger code, relative to the first BDF sample.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Time that this digital trigger code remained asserted. This measures the trigger pulse, not the duration of the stimulus, questionnaire, or mental state.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero based index of the first sample carrying this code."
+  },
+  "trial_type": {
+    "Description": "Event label from the supplied codebook where available.",
+    "Levels": {
+      "trial_start": "Start of the session. Three events are sent separated by 1 second. These events are used to realign data with eye-tracking data (not provided)",
+      "normal_sound": "a normal sound has been played (passive oddball paradigm running in background)",
+      "odd_sound": "an odd sound has been played (passive oddball paradigm running in background)",
+      "questionnaire_start": "Subject has pressed the button declaring a mind wandering event, which will display a phenomenological questionnaire to fill in regarding the mind wandering occurrence.",
+      "questionnaire_end": "Subject completed the questionnaire about a mind wandering occurrence.",
+      "start_counting": "Subject restart the task of counting his breath backward.",
+      "trial_end": "End of the session.",
+      "undocumented": "Code 255 present at recording start. Its meaning is unknown."
+    }
+  },
+  "value": {
+    "Description": "Unsigned integer from the lower 16 bits of the BioSemi Status channel."
+  },
+  "StimulusPresentation": {
+    "SoftwareName": "Psychophysics Toolbox for MATLAB",
+    "SoftwareVersion": "3",
+    "ScreenDistance": 0.6,
+    "HeadStabilization": "chin-rest"
+  }
+}

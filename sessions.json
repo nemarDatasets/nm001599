@@ -1,0 +1,6 @@
+{
+  "days_from_first_eeg": {
+    "Description": "Calendar days since this participant's first EEG session, calculated from the source sessions table. The MRI session has no assigned EEG-relative date.",
+    "Units": "days"
+  }
+}

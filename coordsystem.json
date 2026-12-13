@@ -1,0 +1,5 @@
+{
+  "EEGCoordinateSystem": "Other",
+  "EEGCoordinateUnits": "mm",
+  "EEGCoordinateSystemDescription": "Shared cap layout on a sphere of radius 85 mm. The positive x axis points anteriorly (Fpz), positive y to the left (T7), and positive z superiorly (Cz). The origin is the center of the sphere. Units and axes are inferred from the supplied coordinates. Every supplied electrode table contains the same coordinates; they are not individualized MRI coordinates."
+}

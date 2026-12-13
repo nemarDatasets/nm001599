@@ -1,0 +1,9 @@
+{
+  "Manufacturer": "Philips",
+  "ManufacturersModelName": "Achieva",
+  "SoftwareVersions": "3.2.3",
+  "DeidentificationMethod": [
+    "PyDeface 2.1.0 registered face mask, thresholded at 0.5 in the native voxel grid",
+    "Removed free-text header fields and NIfTI extensions"
+  ]
+}

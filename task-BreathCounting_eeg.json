@@ -1,0 +1,34 @@
+{
+  "TaskName": "Breath Counting",
+  "TaskDescription": "Participants counted breaths backward from ten to one and reported mind wandering using a button. The background oddball sequence used standard 500 Hz tones and infrequent 1000 Hz tones, each lasting 70 ms (Grandchamp et al., 2014).",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "CapManufacturer": "BioSemi",
+  "CapManufacturersModelName": "CAPML64",
+  "InstitutionName": "Centre de Recherche Cerveau et Cognition (CERCO), Toulouse",
+  "SamplingFrequency": 1024,
+  "PowerLineFrequency": 50,
+  "EEGReference": "BioSemi CMS/DRL during acquisition",
+  "Instructions": "Maintain fixation, count breaths backward from ten to one, and repeat. Ignore the sounds. When you notice losing count, press the left mouse button, complete the questionnaire, and use the right mouse button when ready to resume.",
+  "StimulusPresentation": {
+    "SoftwareName": "Psychophysics Toolbox for MATLAB",
+    "SoftwareVersion": "3",
+    "ScreenDistance": 0.6,
+    "HeadStabilization": "chin-rest"
+  },
+  "EEGGround": "BioSemi common mode sense and driven right leg feedback loop. Electrode locations were not documented.",
+  "EEGPlacementScheme": "10-20",
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "Acquisition bandwidth": {
+      "Description": "The BDF analog channel headers report DC to 208 Hz."
+    }
+  },
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 10,
+  "TriggerChannelCount": 1
+}

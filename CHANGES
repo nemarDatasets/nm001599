@@ -1,0 +1,2 @@
+1.0.0  2026-12-12
+  Prepared the source recordings for BIDS 1.11.2. Updated metadata and organization, extracted digital event markers, replaced EEG header dates and times, and defaced both structural MRIs.

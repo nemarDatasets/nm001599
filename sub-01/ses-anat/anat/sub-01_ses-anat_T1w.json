@@ -1,0 +1,18 @@
+{
+  "Manufacturer": "Siemens",
+  "MRAcquisitionType": "3D",
+  "ScanningSequence": "IR\\GR",
+  "SequenceVariant": "SP\\MP",
+  "ScanOptions": "IR",
+  "SequenceName": "*tfl3d1_ns",
+  "EchoTime": 0.00393,
+  "InversionTime": 1.1,
+  "FlipAngle": 15,
+  "SliceThickness": 1.0,
+  "SoftwareVersions": "syngo MR 2004A 4VA25A",
+  "PulseSequenceType": "T1-weighted 3D magnetization-prepared rapid gradient echo (MPRAGE)",
+  "DeidentificationMethod": [
+    "PyDeface 2.1.0 registered face mask, thresholded at 0.5 in the native voxel grid",
+    "Removed free-text header fields and NIfTI extensions"
+  ]
+}

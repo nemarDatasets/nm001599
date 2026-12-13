@@ -1,0 +1,35 @@
+{
+  "Name": "Mind wandering during breath counting: repeated EEG recordings and structural MRI",
+  "BIDSVersion": "1.11.2",
+  "License": "CC0",
+  "Authors": [
+    "Romain Grandchamp",
+    "Claire Braboszcz",
+    "Arnaud Delorme"
+  ],
+  "Acknowledgements": "This work was supported by a thesis fellowship from the French ministry of research, a grant from the FRM Foundation and a grant from ANR.",
+  "HowToAcknowledge": "Please cite the two publications listed in ReferencesAndLinks.",
+  "Funding": [
+    "This work was supported by a thesis fellowship from the French ministry of research, a grant from the FRM Foundation and a grant from ANR."
+  ],
+  "ReferencesAndLinks": [
+    "Grandchamp R, Braboszcz C, Delorme A (2014) Oculometric variations during mind wandering. Front Psychol 5:31.",
+    "Grandchamp R, Braboszcz C, Makeig S, Delorme A (2012) Stability of ICA decomposition across within-subject EEG datasets. In: 2012 Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp 6735–6739."
+  ],
+  "DatasetType": "raw",
+  "EthicsApprovals": [
+    "Grandchamp et al. (2014) report local ethics committee approval for the experimental protocol (CPP 2010-A00744-35)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "PyDeface",
+      "Version": "2.1.0",
+      "CodeURL": "https://github.com/poldracklab/pydeface",
+      "Description": "Registered the facial mask for both structural MRIs. The mask was thresholded at 0.5 and applied to the native source voxel values."
+    },
+    {
+      "Name": "Local BIDS conversion scripts",
+      "Description": "The deposit was prepared from a legacy BIDS-EEG export. Both MRIs were defaced and free-text MRI header fields and extensions were removed. EEG header dates and clock times were replaced with synthetic values. Session intervals and original EEG signal samples were preserved."
+    }
+  ]
+}
