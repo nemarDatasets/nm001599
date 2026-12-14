@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mind wandering during breath counting: repeated EEG recordings and structural MRI",
-  "description": "This dataset contains repeated EEG recordings and structural MRI from two adults performing a breath-counting task that elicits mind wandering. Each participant completed eleven sessions with 64-channel BioSemi EEG at 1024 Hz while counting breaths backward and reporting lapses of attention by button press, with a background auditory oddball sequence. A defaced T1-weighted MRI is included for each participant.",
-  "methods_description": "Eleven EEG sessions per participant were recorded with a BioSemi ActiveTwo system (64 scalp channels, 15 auxiliary channels, one digital status channel, 1024 Hz). Participants silently counted breaths from ten to one, pressed a button when they noticed mind wandering, and answered a questionnaire after each report while an auditory oddball sequence played. T1-weighted MRIs were defaced with PyDeface 2.1.0.",
+  "description": "This dataset contains repeated EEG recordings and structural MRI from two adults performing a breath-counting task designed to study mind wandering. Each participant completed eleven sessions of 64-channel BioSemi EEG at 1024 Hz. During the task, participants reported lapses of attention with a button press while an auditory oddball sequence played in the background. One defaced T1-weighted MRI per participant is also included.",
+  "methods_description": "Participants silently counted breaths backward from ten to one and pressed a button when they noticed their mind had wandered, followed by a questionnaire after each report. EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels, 15 auxiliary channels, digital status channel, 1024 Hz) across eleven sessions per participant. T1-weighted MRIs were defaced with PyDeface 2.1.0.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -31,13 +31,7 @@
       "term": "structural MRI"
     },
     {
-      "term": "repeated measures"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "electroencephalography"
+      "term": "repeated recordings"
     }
   ],
   "related_identifiers": [
@@ -70,12 +64,6 @@
     },
     {
       "funder_name": "ANR"
-    },
-    {
-      "funder_name": "Fondation pour la Recherche Médicale"
-    },
-    {
-      "funder_name": "Agence Nationale de la Recherche"
     }
   ],
   "resource_type_general": "Dataset",
@@ -94,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8c8e2337be1e53c425b57fc6b84a0c93d1a7bcb56eafcedec4fab17033a9ce87"
+  "source_hash": "019590d5e0a64c265d95883a60bb48722432ee0698288b787368d406bbc66745"
 }
