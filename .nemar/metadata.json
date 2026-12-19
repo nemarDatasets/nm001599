@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mind wandering during breath counting: repeated EEG recordings and structural MRI",
-  "description": "This dataset contains repeated EEG recordings and structural MRI from two adults performing a breath-counting task designed to study mind wandering. Each participant completed eleven sessions of 64-channel BioSemi EEG at 1024 Hz. During the task, participants reported lapses of attention with a button press while an auditory oddball sequence played in the background. One defaced T1-weighted MRI per participant is also included.",
-  "methods_description": "Participants silently counted breaths backward from ten to one and pressed a button when they noticed their mind had wandered, followed by a questionnaire after each report. EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels, 15 auxiliary channels, digital status channel, 1024 Hz) across eleven sessions per participant. T1-weighted MRIs were defaced with PyDeface 2.1.0.",
+  "description": "Repeated EEG recordings from two adults, each completing eleven sessions during a breath-counting task designed to elicit mind wandering. Participants counted breaths backward from ten to one and pressed a button when they noticed their minds had wandered, while an auditory oddball sequence played in the background. The dataset includes 64-channel BioSemi BDF recordings at 1024 Hz and one defaced T1-weighted structural MRI per participant.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz, with 64 scalp channels, 15 auxiliary channels and a digital status channel. Participants silently counted breaths and reported mind wandering with a button press, followed by a questionnaire, during a background auditory oddball sequence. T1-weighted MRIs were defaced with PyDeface 2.1.0.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,16 +22,13 @@
       "term": "breath counting"
     },
     {
-      "term": "meditation"
-    },
-    {
       "term": "auditory oddball"
     },
     {
       "term": "structural MRI"
     },
     {
-      "term": "repeated recordings"
+      "term": "repeated sessions"
     }
   ],
   "related_identifiers": [
@@ -79,8 +76,9 @@
     ".bdf",
     ".gz",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "019590d5e0a64c265d95883a60bb48722432ee0698288b787368d406bbc66745"
+  "source_hash": "56ff946740f5f58b8560b6691c2edcd835c950d59e2def365c9649f5ea468478"
 }
