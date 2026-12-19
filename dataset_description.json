@@ -32,5 +32,6 @@
       "Name": "Local BIDS conversion scripts",
       "Description": "The deposit was prepared from a legacy BIDS-EEG export. Both MRIs were defaced and free-text MRI header fields and extensions were removed. EEG header dates and clock times were replaced with synthetic values. Session intervals and original EEG signal samples were preserved."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001599"
 }
